@@ -1,4 +1,4 @@
-DCMI FOAF Agreement: 2015 status update
+DCMI FOAF Agreement: 2017 status update
 
 Tom Baker and Dan Brickley
 
