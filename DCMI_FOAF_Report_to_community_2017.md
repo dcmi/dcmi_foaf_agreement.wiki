@@ -27,7 +27,7 @@ The status of specific agreements is reported below.
 "The FOAF Project will grant DCMI administrative and technical access to the domain xmlns.com."
 
 * Dan Brickley, Libby Miller, and Tom Baker currently have the DNS password
-* Tom has put the password into a password vault shared with Stuart Sutton
+* Tom has put the password into a password vault shared with DCMI managing director Paul Walk
 
 ----------------------------------------------------------------------
 "DCMI will monitor payment of domain name fees by the FOAF Project."
@@ -47,18 +47,27 @@ The status of specific agreements is reported below.
 ----------------------------------------------------------------------
 "DCMI will mirror the FOAF Subversion project."
 
-* FOAF has been copied from http://svn.foaf-project.org/foaf/ to
-  https://github.com/foaf/foaf, which is now considered "primary".
+* FOAF was copied from http://svn.foaf-project.org/foaf/ to
+  https://github.com/foaf/foaf.  As of July 2017, the website explains:
 
-* https://libraries.io/github/foaf/foaf also says that the Github repo should
-  be considered primary.
+> This is a 2015 reflection of the main FOAF project Subversion repository into
+> Github.
+>
+> Historically we had two repos: foaf/ which was the core specs, and foaftown/
+> which was a more random scratchpad.
+>
+> We aim to ultimately treat this git repo as primary, and the svn as either
+> frozen or (if someone does the work) something that can be sync'd with latest
+> state of git master branch. However at the time of writing (2017) it is not
+> 100% validated as fully representing the full history and most recent edits
+> of our work.
 
 * DCMI has forked the repository to
-  [https://github.com/dcmi/foaf](https://github.com/dcmi/foaf).
+  [ https://github.com/dcmi/foaf ](https://github.com/dcmi/foaf).
 
 * Dan wants to fix some issues with the migration of versioning information so
   has asked us to keep our snapshots of the Subversion repo.  These are
-  archived in [`dcmi_foaf_cooperation` repo](https://github.com/dcmi/dcmi_foaf_cooperation/backups). 
+  archived in [a Github repo](https://github.com/dcmi/dcmi_foaf_agreement/tree/master/backups).
   The Github repo uses [Github Large File Support](https://git-lfs.github.com)
   for all files with the extension `.gz`.
 
